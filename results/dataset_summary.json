@@ -1,0 +1,199 @@
+{
+  "created": "2026-12-11T11:04:54+00:00",
+  "dataset_name": "ISL English Alphabet Static Gestures",
+  "total_images": 59642,
+  "total_usable_samples": 46558,
+  "duplicates_removed": 3,
+  "n_classes": 26,
+  "per_class": {
+    "A": {
+      "images": 2060,
+      "extracted": 1669,
+      "no_hand": 391,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8102
+    },
+    "B": {
+      "images": 2070,
+      "extracted": 1756,
+      "no_hand": 314,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8483
+    },
+    "C": {
+      "images": 1937,
+      "extracted": 1562,
+      "no_hand": 375,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8064
+    },
+    "D": {
+      "images": 2188,
+      "extracted": 1964,
+      "no_hand": 224,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8976
+    },
+    "E": {
+      "images": 4255,
+      "extracted": 3030,
+      "no_hand": 1225,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7121
+    },
+    "F": {
+      "images": 2479,
+      "extracted": 2114,
+      "no_hand": 365,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8528
+    },
+    "G": {
+      "images": 2111,
+      "extracted": 1678,
+      "no_hand": 433,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7949
+    },
+    "H": {
+      "images": 2400,
+      "extracted": 1969,
+      "no_hand": 431,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8204
+    },
+    "I": {
+      "images": 2278,
+      "extracted": 1760,
+      "no_hand": 518,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7726
+    },
+    "J": {
+      "images": 2198,
+      "extracted": 1392,
+      "no_hand": 806,
+      "unreadable": 0,
+      "hand_detection_rate": 0.6333
+    },
+    "K": {
+      "images": 2338,
+      "extracted": 1997,
+      "no_hand": 341,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8541
+    },
+    "L": {
+      "images": 2198,
+      "extracted": 1325,
+      "no_hand": 873,
+      "unreadable": 0,
+      "hand_detection_rate": 0.6028
+    },
+    "M": {
+      "images": 2286,
+      "extracted": 1905,
+      "no_hand": 381,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8333
+    },
+    "N": {
+      "images": 2182,
+      "extracted": 1913,
+      "no_hand": 269,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8767
+    },
+    "O": {
+      "images": 2170,
+      "extracted": 1617,
+      "no_hand": 553,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7452
+    },
+    "P": {
+      "images": 2300,
+      "extracted": 1957,
+      "no_hand": 343,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8509
+    },
+    "Q": {
+      "images": 2236,
+      "extracted": 1447,
+      "no_hand": 789,
+      "unreadable": 0,
+      "hand_detection_rate": 0.6471
+    },
+    "R": {
+      "images": 2273,
+      "extracted": 1706,
+      "no_hand": 567,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7505
+    },
+    "S": {
+      "images": 2060,
+      "extracted": 1654,
+      "no_hand": 406,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8029
+    },
+    "T": {
+      "images": 2239,
+      "extracted": 2007,
+      "no_hand": 232,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8964
+    },
+    "U": {
+      "images": 2028,
+      "extracted": 1406,
+      "no_hand": 622,
+      "unreadable": 0,
+      "hand_detection_rate": 0.6933
+    },
+    "V": {
+      "images": 2146,
+      "extracted": 1214,
+      "no_hand": 932,
+      "unreadable": 0,
+      "hand_detection_rate": 0.5657
+    },
+    "W": {
+      "images": 2189,
+      "extracted": 1830,
+      "no_hand": 359,
+      "unreadable": 0,
+      "hand_detection_rate": 0.836
+    },
+    "X": {
+      "images": 2000,
+      "extracted": 1763,
+      "no_hand": 237,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8815
+    },
+    "Y": {
+      "images": 2294,
+      "extracted": 1785,
+      "no_hand": 509,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7781
+    },
+    "Z": {
+      "images": 2727,
+      "extracted": 2138,
+      "no_hand": 589,
+      "unreadable": 0,
+      "hand_detection_rate": 0.784
+    }
+  },
+  "missing_classes": [],
+  "flagged_classes": {},
+  "split_sizes": {
+    "train": 32587,
+    "val": 6984,
+    "test": 6984
+  }
+}

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 360" width="400" height="360">
+  <ellipse cx="200" cy="332" rx="120" ry="12" fill="#E9A57B" opacity=".45"/>
+  <!-- confetti leaves -->
+  <g fill="#D4DD62"><ellipse cx="60" cy="70" rx="16" ry="7" transform="rotate(-30 60 70)"/><ellipse cx="338" cy="58" rx="14" ry="6" transform="rotate(25 338 58)"/>
+  <ellipse cx="350" cy="190" rx="12" ry="5" transform="rotate(-50 350 190)"/><ellipse cx="46" cy="210" rx="13" ry="5" transform="rotate(40 46 210)"/></g>
+  <g fill="#F08A4B"><ellipse cx="92" cy="130" rx="10" ry="5" transform="rotate(60 92 130)"/><ellipse cx="318" cy="120" rx="9" ry="4" transform="rotate(-20 318 120)"/></g>
+  <!-- sleeve -->
+  <rect x="140" y="262" width="120" height="62" rx="16" fill="#E8501E"/>
+  <rect x="140" y="262" width="120" height="14" rx="7" fill="#C9410F"/>
+  <!-- thumb -->
+  <rect x="82" y="170" width="38" height="92" rx="19" fill="#FFB27A" transform="rotate(-38 101 216)"/>
+  <!-- fingers -->
+  <rect x="124" y="58" width="38" height="132" rx="19" fill="#FFB27A" transform="rotate(-10 143 124)"/>
+  <rect x="166" y="38" width="38" height="150" rx="19" fill="#FFB27A"/>
+  <rect x="208" y="46" width="38" height="142" rx="19" fill="#FFB27A" transform="rotate(6 227 117)"/>
+  <rect x="248" y="74" width="34" height="122" rx="17" fill="#FFB27A" transform="rotate(16 265 135)"/>
+  <!-- palm -->
+  <rect x="120" y="150" width="166" height="128" rx="60" fill="#FFBF8F"/>
+  <!-- face -->
+  <circle cx="172" cy="212" r="8" fill="#3A2A22"/><circle cx="234" cy="212" r="8" fill="#3A2A22"/>
+  <circle cx="175" cy="209" r="2.5" fill="#fff"/><circle cx="237" cy="209" r="2.5" fill="#fff"/>
+  <ellipse cx="150" cy="236" rx="13" ry="8" fill="#F58A5E" opacity=".55"/><ellipse cx="256" cy="236" rx="13" ry="8" fill="#F58A5E" opacity=".55"/>
+  <path d="M186 236 Q203 254 220 236" fill="none" stroke="#3A2A22" stroke-width="5" stroke-linecap="round"/>
+  <!-- wave marks -->
+  <g fill="none" stroke="#E8501E" stroke-width="5" stroke-linecap="round"><path d="M300 40 q14 -14 28 0"/><path d="M308 22 q18 -18 36 0"/></g>
+</svg>

@@ -1,0 +1,4 @@
+# Extra packages for local training and testing (not needed to run the deployed app).
+-r requirements.txt
+tensorflow-cpu>=2.16,<3   # Keras ANN. Python 3.13 needs TF >= 2.20. If it will not install, skip it and use --ann-backend sklearn.
+pytest>=8

@@ -1,0 +1,46 @@
+# environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+# secrets
+.streamlit/secrets.toml
+.env
+# data: never commit raw or processed datasets
+dataset/raw/
+dataset/processed/
+dataset/*.zip
+# big/temporary training outputs (trained model files in models/ ARE committed for deployment)
+*.keras
+*.h5
+*.log
+.DS_Store
+Thumbs.db
+
+# local user database (contains account data; never commit)
+data/
+*.db
+
+# Exclude all local training datasets
+dataset/*
+!dataset/README.md
+!dataset/.gitkeep
+
+# Exclude old UI redesign backups and patch copies
+.backup_signsense_redesign/
+signsense_redesign_patch/
+
+# Exclude temporary model/metrics backups
+models/model_metadata_backup.json
+results/metrics_backup.json
+
+# Local development utilities and source snapshots
+check_css.py
+copy_numbers.py
+signsense_charts_source.txt
+signsense_ui_source.txt
+src/vision/webcam_before_optimization.py

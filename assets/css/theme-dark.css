@@ -1,0 +1,62 @@
+
+/* SignSense Dark Theme — Dark Espresso, Emerald & Champagne */
+
+:root {
+    color-scheme: dark;
+
+    /* Canvas and layered surfaces */
+    --bg: #2C1A14;
+    --surface: #38231B;
+    --surface-raised: #452B20;
+    --field-bg: #38231B;
+    --nav-bg: rgba(44, 26, 20, 0.94);
+
+    /* Text and borders */
+    --text: #FAF2EA;
+    --text-muted: #D7C2B5;
+    --border: rgba(250, 242, 234, 0.11);
+    --border-strong: rgba(250, 242, 234, 0.23);
+
+    /* Welcome heading only */
+    --welcome-heading: #F4C9A8;
+
+    /* Brand accents */
+    --accent: #D6AE65;
+    --accent-soft: rgba(214, 174, 101, 0.15);
+    --accent-strong: #23866A;
+    --terracotta: #C25B3E;
+    --terracotta-strong: #B34C34;
+    --champagne: #D6AE65;
+    --espresso: #2C1A14;
+    --cream: #FAF2EA;
+
+    /* Buttons and navigation */
+    --btn-bg: #D6AE65;
+    --btn-fg: #2C1A14;
+    --btn-hover: #E2BF7F;
+    --nav-active: #B34C34;
+    --nav-active-text: #FAF2EA;
+
+    /* Feedback */
+    --success: #69C6A0;
+    --success-bg: rgba(35, 134, 106, 0.20);
+    --warning: #E5C17D;
+    --warning-bg: rgba(214, 174, 101, 0.17);
+    --highlight: #E17A59;
+    --highlight-soft: rgba(194, 91, 62, 0.20);
+    --danger: #F08E7B;
+    --danger-bg: rgba(168, 62, 50, 0.20);
+    --info: #69C7BE;
+    --info-bg: rgba(15, 118, 110, 0.22);
+
+    /* Sidebar */
+    --sidebar-bg: #24140F;
+    --sidebar-text: #FAF2EA;
+    --sidebar-muted: #D7C2B5;
+    --sidebar-active: #B34C34;
+    --sidebar-active-text: #FAF2EA;
+
+    /* Chart styling */
+    --plot-grid: rgba(250, 242, 234, 0.13);
+    --shadow-soft: 0 10px 30px rgba(0, 0, 0, 0.20);
+}

@@ -1,0 +1,18 @@
+[theme]
+base = "light"
+primaryColor = "#8C8DBA"
+backgroundColor = "#F5F2EF"
+secondaryBackgroundColor = "#EBE7E2"
+textColor = "#172335"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"      # removes the Deploy button and developer toolbar items
+
+[server]
+headless = true
+maxUploadSize = 8
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false

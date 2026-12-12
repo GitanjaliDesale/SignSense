@@ -1,0 +1,7 @@
+{
+  "feature_dim": 149,
+  "num_hands": 2,
+  "per_hand_dim": 72,
+  "hand_ordering": "by wrist x position, left-most in image first",
+  "normalisation": "wrist-relative coordinates divided by max landmark distance in the image plane"
+}

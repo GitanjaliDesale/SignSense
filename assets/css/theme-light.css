@@ -1,0 +1,57 @@
+/* SignSense Light Theme — Warm Cream, Teal & Terracotta */
+:root {
+    color-scheme: light;
+
+    /* Canvas and layered surfaces */
+    --bg: #FAF2EA;
+    --surface: #F4E7DC;
+    --surface-raised: #FFFCF8;
+    --field-bg: #FFFFFF;
+    --nav-bg: rgba(255, 252, 248, 0.92);
+
+    /* Text and borders */
+    --text: #2C1A14;
+    --text-muted: #765F54;
+    --border: rgba(44, 26, 20, 0.10);
+    --border-strong: rgba(44, 26, 20, 0.22);
+
+    /* Brand accents */
+    --accent: #0F766E;
+    --accent-soft: rgba(15, 118, 110, 0.12);
+    --accent-strong: #23866A;
+    --terracotta: #C25B3E;
+    --terracotta-strong: #A94730;
+    --champagne: #D6AE65;
+    --espresso: #2C1A14;
+    --cream: #FAF2EA;
+
+    /* Buttons and navigation */
+    --btn-bg: #0F766E;
+    --btn-fg: #FFFFFF;
+    --btn-hover: #0B625B;
+    --nav-active: #0F766E;
+    --nav-active-text: #FFFFFF;
+
+    /* Feedback */
+    --success: #19765D;
+    --success-bg: #E2F1E9;
+    --warning: #855B1D;
+    --warning-bg: #F7EEDB;
+    --highlight: #C25B3E;
+    --highlight-soft: #F4DED5;
+    --danger: #A83E32;
+    --danger-bg: #F8E5E0;
+    --info: #0F766E;
+    --info-bg: #E1F0ED;
+
+    /* Sidebar */
+    --sidebar-bg: #F4E7DC;
+    --sidebar-text: #2C1A14;
+    --sidebar-muted: #765F54;
+    --sidebar-active: #0F766E;
+    --sidebar-active-text: #FFFFFF;
+
+    /* Chart styling */
+    --plot-grid: rgba(44, 26, 20, 0.11);
+    --shadow-soft: 0 8px 28px rgba(67, 39, 26, 0.07);
+}

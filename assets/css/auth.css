@@ -1,0 +1,53 @@
+/* SignSense authentication — same warm cream and terracotta identity. */
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap');
+[data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"],
+[data-testid="stToolbar"], #MainMenu, footer { display: none !important; }
+.stApp, [data-testid="stAppViewContainer"], [data-testid="stMain"],
+[data-testid="stHeader"] { background: #FAF2EA !important; }
+.stApp {
+    background: radial-gradient(circle at 80% 15%, #F2D9C8 0, transparent 34%),
+                linear-gradient(135deg, #FAF2EA 0%, #F4E7DC 100%) !important;
+    font-family: 'Manrope', sans-serif;
+}
+.block-container {
+    max-width: 1020px !important;
+    margin: 3vh auto;
+    padding: 2.5rem 2.7rem !important;
+    background: rgba(255, 252, 248, 0.88);
+    border-radius: 22px;
+    border: 1px solid rgba(44, 26, 20, 0.10);
+    box-shadow: 0 18px 50px rgba(67, 39, 26, 0.09);
+}
+.stApp :is(p, label, h1, h2, h3, span, li,
+[data-testid="stMarkdownContainer"]):not(button *) { color: #2C1A14; }
+h1, .auth-title { font-family: 'DM Serif Display', Georgia, serif !important; }
+.auth-brand { display: flex; align-items: center; gap: .5rem; margin-bottom: .5rem; }
+.auth-brand img { height: 38px; }
+.auth-title { font-weight: 700; font-size: 2.3rem; margin: .2rem 0 1rem; color: #2C1A14 !important; }
+.auth-sub { color: #765F54 !important; margin: -.6rem 0 1rem; font-size: .94rem; }
+.stApp :is([data-baseweb="input"], [data-baseweb="base-input"]) {
+    background: #FFFFFF !important; border: 1px solid #DCC9BC !important; border-radius: 10px !important;
+}
+.stApp input { color: #2C1A14 !important; -webkit-text-fill-color: #2C1A14 !important; background: transparent !important; }
+.stApp [data-baseweb="input"] button svg { fill: #765F54 !important; }
+.stApp [data-testid="stFormSubmitButton"] button,
+.stApp [data-testid="stBaseButton-primary"],
+.stApp [data-testid="stBaseButton-primaryFormSubmit"] {
+    background: #0F766E !important; border: 1px solid #0F766E !important;
+    color: #FFFFFF !important; border-radius: 10px; min-height: 46px; font-weight: 700; width: 100%;
+}
+.stApp [data-testid="stFormSubmitButton"] button:hover { background: #0B625B !important; border-color: #0B625B !important; }
+.stApp [data-testid="stFormSubmitButton"] button p { color: #FFFFFF !important; }
+.stApp [data-testid="stForm"] { border: 0 !important; padding: 0 !important; background: transparent !important; }
+.stApp a, .stApp [data-testid="stPageLink-NavLink"] p { color: #A94730 !important; font-weight: 700; }
+.stApp [data-testid="stAlert"] { background: #F7EEDB !important; border: 1px solid #E7D4B0 !important; }
+.stApp [data-testid="stAlert"] * { color: #2C1A14 !important; }
+.stApp [data-testid="stCheckbox"] label span { color: #2C1A14 !important; }
+button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid #0F766E !important; outline-offset: 2px; }
+.auth-visual { display: flex; align-items: center; justify-content: center; height: 100%; min-height: 300px; }
+.auth-visual svg { width: 100%; max-width: 380px; height: auto; }
+.auth-foot { text-align: center; margin-top: .8rem; font-size: .92rem; }
+@media (max-width: 760px) {
+    .block-container { padding: 1.4rem 1.2rem !important; margin: 1vh auto; border-radius: 16px; }
+    .auth-visual { display: none; }
+}

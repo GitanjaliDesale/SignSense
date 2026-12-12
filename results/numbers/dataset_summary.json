@@ -1,0 +1,94 @@
+{
+  "created": "2026-12-12T13:00:57+00:00",
+  "dataset_name": "ISL Numerals Dataset",
+  "total_images": 25133,
+  "total_usable_samples": 19489,
+  "duplicates_removed": 102,
+  "n_classes": 11,
+  "per_class": {
+    "0": {
+      "images": 2339,
+      "extracted": 1951,
+      "no_hand": 388,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8341
+    },
+    "1": {
+      "images": 2158,
+      "extracted": 1763,
+      "no_hand": 395,
+      "unreadable": 0,
+      "hand_detection_rate": 0.817
+    },
+    "2": {
+      "images": 2348,
+      "extracted": 1763,
+      "no_hand": 585,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7509
+    },
+    "3": {
+      "images": 2211,
+      "extracted": 1695,
+      "no_hand": 516,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7666
+    },
+    "4": {
+      "images": 2202,
+      "extracted": 1713,
+      "no_hand": 489,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7779
+    },
+    "5": {
+      "images": 2283,
+      "extracted": 1785,
+      "no_hand": 498,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7819
+    },
+    "6": {
+      "images": 2122,
+      "extracted": 1676,
+      "no_hand": 446,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7898
+    },
+    "7": {
+      "images": 2438,
+      "extracted": 1867,
+      "no_hand": 571,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7658
+    },
+    "8": {
+      "images": 2425,
+      "extracted": 1658,
+      "no_hand": 767,
+      "unreadable": 0,
+      "hand_detection_rate": 0.6837
+    },
+    "9a": {
+      "images": 2292,
+      "extracted": 1669,
+      "no_hand": 623,
+      "unreadable": 0,
+      "hand_detection_rate": 0.7282
+    },
+    "9b": {
+      "images": 2315,
+      "extracted": 1949,
+      "no_hand": 366,
+      "unreadable": 0,
+      "hand_detection_rate": 0.8419
+    }
+  },
+  "missing_classes": [],
+  "flagged_classes": {},
+  "split_sizes": {
+    "train": 13570,
+    "val": 2908,
+    "test": 2909
+  }
+}
