@@ -22,7 +22,7 @@ dataset/*.zip
 Thumbs.db
 
 # local user database (contains account data; never commit)
-data/
+/data/
 *.db
 
 # Exclude all local training datasets
